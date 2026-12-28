@@ -1,0 +1,13 @@
+{
+  "name": "stemdeck-site",
+  "version": "1.0.0",
+  "description": "StemDeck44 marketing site build tooling",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i src/tailwind.css -o public/assets/site.css --minify"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  },
+  "private": true
+}

@@ -52,6 +52,8 @@ firebase login              # one time
 firebase deploy --only hosting
 ```
 
+The deploy stops unless the tree is clean and `HEAD` equals `origin/main` (`scripts/predeploy-check.sh`), so merge and pull first.
+
 That's it. Pages publish in 30–60 seconds.
 
 ## Where this site connects to the rest of the project

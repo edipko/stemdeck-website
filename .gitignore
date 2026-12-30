@@ -3,3 +3,6 @@ node_modules/
 .DS_Store
 .env
 
+
+# Written by the Firebase CLI during a deploy; the predeploy check needs a clean tree.
+firebase-debug*.log
